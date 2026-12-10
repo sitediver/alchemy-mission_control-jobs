@@ -18,7 +18,7 @@ jobs:
           - alchemy_cms: "8.3"
             rails: "8.0"
             ruby: "3.4"
-          - alchemy_cms: "8.3"
+          - alchemy_cms: "8.4"
             rails: "8.1"
             ruby: "3.4"
     env:
@@ -34,7 +34,7 @@ jobs:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
           rubygems: "latest"
-          
+
       - name: Install libvips
         run: |
           sudo apt-get update -qq
