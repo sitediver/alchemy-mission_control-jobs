@@ -6,9 +6,10 @@ gem "propshaft"
 
 alchemy_cms_version = ENV.fetch("ALCHEMY_CMS_VERSION", "8.3")
 
-gem "alchemy_cms", "~> #{alchemy_cms_version}"
-gem "alchemy-devise", "~> #{alchemy_cms_version}"
+gem "alchemy_cms", "~> #{alchemy_cms_version}.0"
+gem "alchemy-devise", "~> #{alchemy_cms_version}.0"
 gem "ruby-vips", "~> 2.0"
+gem "dragonfly", "~> 1.4"
 
 # Specify your gem's dependencies in alchemy-mission_control-jobs.gemspec.
 gemspec
@@ -17,6 +18,9 @@ rails_version = ENV.fetch("RAILS_VERSION", "8.0")
 gem "rails", "~> #{rails_version}.0"
 
 gem "solid_queue"
+
+gem "json", "< 3.0"
+gem "capybara", github: "teamcapybara/capybara"
 
 gem "standard", "~> 1.44"
 gem "github_changelog_generator", require: false
